@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-   "scripts": {
+  "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "node server.js",
     "dev": "nodemon server.js"
@@ -15,9 +15,18 @@
   "dependencies": {
     "dotenv": "^17.3.1",
     "express": "^5.2.1",
-    "mongoose": "^9.2.4"
+    "mongodb": "^7.1.0",
+    "mongoose": "^9.3.1"
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/glennaljow/IT112_Week7_FullStackStarter_Lab.git"
+  },
+  "bugs": {
+    "url": "https://github.com/glennaljow/IT112_Week7_FullStackStarter_Lab/issues"
+  },
+  "homepage": "https://github.com/glennaljow/IT112_Week7_FullStackStarter_Lab#readme"
 }
